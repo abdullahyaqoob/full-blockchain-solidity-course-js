@@ -607,7 +607,7 @@ Backup Faucet: https://goerlifaucet.com/
 -   [Nakamoto Consensus](https://blockonomi.com/nakamoto-consensus/)
 -   [Ethereum 2 (the merge)](https://ethereum.org/en/eth2/)
 
-🎊🎊🎊🎊🎊🎊🎊🎊🎊🎊🎊🎊 Completed Blockchain Basics! 🎊🎊🎊🎊🎊🎊🎊🎊🎊🎊🎊🎊 
+🎊🎊🎊🎊🎊🎊🎊🎊🎊🎊🎊🎊 Completed Blockchain Basics!!! 🎊🎊🎊🎊🎊🎊🎊🎊🎊🎊🎊🎊 
 
 # Lesson 2: [Welcome to Remix! Simple Storage](https://github.com/PatrickAlphaC/simple-storage-fcc)
 
